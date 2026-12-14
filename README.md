@@ -1,61 +1,59 @@
-# 沁珮技能包全家桶（qinpei-skills）
+# QP 展业技能集（qinpei-skills）
 
-沁珮把长期使用的团队展业与信任经营方法，沉淀成一组可被 AI 调用的技能（Skill）。
-本仓库公开技能源码与发行包，供学员安装、使用和二次学习。
+大健康分享经济（直销）的开源方法论技能集。技能是方法，不替代课程、带教、陪跑和批作业。
 
-> 核心逻辑：**技能是方法，不是交付物。** 真正值钱的是「教你怎么用、陪你练、帮你批作业」的服务。
+## 当前内容
 
-## 当前技能清单（11 个）
+**10 个 SkillHub 技能＋1 个历史 zip 包。** 内部 slug 保持不变，前台统一使用 QP 展示名。
 
 | 技能 | 版本 | 作用 |
 | --- | --- | --- |
-| `qinpei` | 1.12.1 | QP展业管家：识别需求、检查安装并路由到对应技能（说「qp」触发） |
-| `qinpei-profile` | 1.4.0 | 共享画像银行：经学员同意后沉淀画像，供全家桶复用 |
-| `qinpei-wechat-trust` | 2.6.0 | 朋友圈信任经营：名片、发圈、计划与钩子资料 |
-| `qinpei-community-ops-trust` | 3.5.0 | 社群运营提效：群公告、排期、互动、带教与复盘 |
-| `qinpei-salon-ops-trust` | 2.3.0 | 线下沙龙信任经营：策划、邀约、执行、跟进与复盘 |
-| `qinpei-storytelling` | 2.3.0 | 故事力提效：从真实经历提炼故事并完成发布自检 |
-| `qinpei-ip-diagnosis` | 5.0.1 | 差异化业务定位诊断：三问、赛道、模式、背书、表达与获客链路 |
-| `qinpei-business-check` | 3.1.0 | 展业诊断：定位业务断点，保留原有开源版本 |
-| `qinpei-video-trust` | 1.0.1 | 口播视频AI搭子：选题、口播创作、诊断与合规自检 |
-| `qinpei-1v1-sales` | 1.2.0 | 一对一顾问式销售：问诊、方案、异议、成交与跟进 |
-| `qinpei-sixstep-check` | 1.0.3 | 六步展业链路诊断：定位拓客到赋能伙伴的具体断点 |
+| `qinpei` | 1.12.2 | QP展业管家：需求判断、安装检查与任务路由 |
+| `qinpei-profile` | 1.4.1 | QP画像银行：授权保存、外置存储、导入导出 |
+| `qinpei-wechat-trust` | 2.6.1 | QP朋友圈信任经营 |
+| `qinpei-community-ops-trust` | 3.5.1 | QP社群运营提效 |
+| `qinpei-salon-ops-trust` | 2.3.1 | QP线下沙龙信任经营 |
+| `qinpei-storytelling` | 2.3.1 | QP故事力提效 |
+| `qinpei-ip-diagnosis` | 5.0.2 | QP差异化业务定位 |
+| `qinpei-video-trust` | 1.0.2 | QP口播视频AI搭子 |
+| `qinpei-1v1-sales` | 1.2.1 | QP一对一顾问成交 |
+| `qinpei-sixstep-check` | 1.0.4 | QP新展业链路诊断 |
+| `qinpei-business-check` | 3.1.1 | 历史展业诊断 zip，未上架 SkillHub |
 
-其中 `qinpei` 与 `qinpei-profile` 是核心入口；其余技能按实际需求安装。
+## 学员安装（唯一主通路）
 
-## 安装方式（SkillHub 优先）
+1. 打开 https://www.workbuddy.cn/ 下载并登录 WorkBuddy。
+2. 进入「专家·技能·连接器」→「技能」→「技能市场」。
+3. 搜索 **QP展业**，安装 **QP展业管家**。
+4. 新建对话输入 **qp**。
 
-新学员统一从 **WorkBuddy 技能中心 / SkillHub** 安装，搜索发布者 **`indiv-qinpei`** 或对应技能名。
+搜索异常时，在 WorkBuddy 对话发送：
 
-也可以把下面这句话直接发给 WorkBuddy：
+> 请根据 https://skillhub.cn/install/skillhub.md 安装 @indiv-qinpei/qinpei
 
-```
-请根据 https://skillhub.cn/install/skillhub.md 安装 @indiv-qinpei/qinpei
-```
+不要让学员下载 zip，不要使用第三方代理，不要逐个搜「社群运营」「个人定位」等公共词。单包直装见 `install-one.md`。
 
-装好后说「**qp**」，由 QP展业管家判断该用哪个技能；不要一次装满所有包。
+## 安全升级与学员数据
 
-## 升级
+升级流程见 `upgrade.md`。核心规则：
 
-已安装 SkillHub 版本的学员，可直接对 WorkBuddy 说「升级沁珮技能包」或通过技能中心更新。
+- 只升级已经安装的包，同时识别命名空间和旧目录。
+- 新资料统一保存到 `~/.workbuddy/qinpei-data/`。
+- 旧技能目录里的画像、档案和故事只读兼容；迁移必须经学员同意，先备份、再复制、回读，原文件保留。
+- 未完成资料门禁，不执行 `--force`，不引导直接覆盖更新。
+- 严禁删除、递归清空技能目录来升级。
 
-- 只升级已经安装的技能，不借机安装无关技能。
-- 学员画像、学员档案和自行保存的内容不属于发行包，不应被覆盖或删除。
-- GitHub 保留同名 zip 镜像，原有文件路径不变；历史安装说明仅为旧链路兼容保留。
-
-## GitHub 仓库内容
+## 仓库内容
 
 - `skills/`：11 个技能的公开源码。
-- `skillhub-zips/`：对应的 zip 发行包；SkillHub 最新 10 包已于 2026-11-25 对齐。
-- `skills-catalog.md`：版本清单与同步验收表。
-- `CHANGELOG.md`：公开版本变更记录。
+- `skillhub-zips/`：同名发行包；10 个用于 SkillHub，1 个为历史展业诊断。
+- `skills-catalog.md`：版本清单。
+- `install.md` / `install-one.md`：SkillHub 安装说明。
+- `upgrade.md`：兼容旧升级口令的安全流程。
 
-## 开源与隐私边界
+## 开源、隐私与合规
 
-- 本仓库技能以 **MIT 协议**开源，可自由使用、修改、再分发。
-- 公开版本不包含学员画像、学员档案、访问令牌或私有凭证。
-- 案例与示范不得被当作真实业绩承诺；大健康内容仍须遵守平台合规与就医边界。
-
----
-
-由沁珮与 WorkBuddy 共建 · 让好的展业方法，人人装得上。
+- MIT 协议开源。
+- 公开源码与发行包不得包含真实学员画像、学员档案、学员故事、访问令牌或私有凭证。
+- 公开技能不读取创作者私有知识库、个人记忆或其他学员资料。
+- 案例不得构成效果或收益承诺；大健康内容遵守医疗边界，平台规则以发布时最新规则为准。

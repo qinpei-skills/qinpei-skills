@@ -3,7 +3,7 @@
 qinpei=1.12.3
 qinpei-profile=1.4.1
 qinpei-wechat-trust=2.6.1
-qinpei-community-ops-trust=3.6.1
+qinpei-community-ops-trust=3.6.2
 qinpei-salon-ops-trust=2.3.1
 qinpei-storytelling=2.3.1
 qinpei-ip-diagnosis=5.0.2
@@ -22,7 +22,7 @@ qinpei-sixstep-check=1.0.4
 | qinpei | QP展业管家 | 1.12.3 | SkillHub |
 | qinpei-profile | QP画像银行 | 1.4.1 | SkillHub |
 | qinpei-wechat-trust | QP朋友圈信任经营 | 2.6.1 | SkillHub |
-| qinpei-community-ops-trust | QP社群运营提效 | 3.6.1 | SkillHub |
+| qinpei-community-ops-trust | QP社群运营提效 | 3.6.2 | SkillHub |
 | qinpei-salon-ops-trust | QP线下沙龙信任经营 | 2.3.1 | SkillHub |
 | qinpei-storytelling | QP故事力提效 | 2.3.1 | SkillHub |
 | qinpei-ip-diagnosis | QP差异化业务定位 | 5.0.2 | SkillHub |

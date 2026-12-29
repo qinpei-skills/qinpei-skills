@@ -11,7 +11,7 @@
 | `qinpei` | 1.12.3 | QP展业管家：需求判断、安装检查与任务路由 |
 | `qinpei-profile` | 1.4.1 | QP画像银行：授权保存、外置存储、导入导出 |
 | `qinpei-wechat-trust` | 2.6.1 | QP朋友圈信任经营 |
-| `qinpei-community-ops-trust` | 3.6.0 | QP社群运营提效：六类群分流、群内微课与第4课单条消息作业 |
+| `qinpei-community-ops-trust` | 3.6.1 | QP社群运营提效：六类群分流、群内微课；听课可衔接第4课，未听课也能直接生成 |
 | `qinpei-salon-ops-trust` | 2.3.1 | QP线下沙龙信任经营 |
 | `qinpei-storytelling` | 2.3.1 | QP故事力提效 |
 | `qinpei-ip-diagnosis` | 5.0.2 | QP差异化业务定位 |
